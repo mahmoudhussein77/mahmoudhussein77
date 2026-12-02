@@ -60,6 +60,8 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab"/>
 
+<br/><br/>
+
 </div>
 
 <details>
