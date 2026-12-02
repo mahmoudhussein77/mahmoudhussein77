@@ -152,12 +152,9 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 
 ---
 
-### 📈 GitHub Stats
+### 🐍 Contribution Activity
 
 <div align="center">
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahmoudhussein77&theme=tokyonight" alt="GitHub stats"/>
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mahmoudhussein77&theme=tokyonight" alt="Top languages"/>
 
 <!-- Generated daily by .github/workflows/snake.yml (appears after the first workflow run) -->
 <picture>
