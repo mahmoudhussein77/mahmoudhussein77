@@ -149,9 +149,9 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 ### 🎓 Education & Training
 
 - **B.Sc. Computer Science** — Faculty of Computers and AI, Fayoum University · `09/2022 – 06/2026` · GPA 3.0 (Very Good)
+- **CCNA v7 – Routing and Switching (120 h)** — NTI · Digital Egypt Youth (DEY), Creativa Innovation Hubs · `01/2026 – 03/2026` · Grade B+ (Very Good)
 - **Machine Learning Training (120 h)** — National Telecommunication Institute (NTI) · `06/2025 – 08/2025` · Grade A (Excellent)
 - **Introducing Generative AI with AWS** — Udacity · `05/2025 – 06/2025` · Certificate of Completion
-- **CCNA v7 – Routing and Switching (120 h)** — NTI · Digital Egypt Youth (DEY), Creativa Innovation Hubs · Grade B+ (Very Good)
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:f72585,50:7209b7,100:3a0ca3&section=footer" width="100%" alt=""/>
