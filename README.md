@@ -64,6 +64,8 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 
 </div>
 
+<br/><br/>
+
 <details>
 <summary><b>Full skills list by specialization</b></summary>
 <br/>
