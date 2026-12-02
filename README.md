@@ -76,7 +76,7 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 | **Backend & apps** | FastAPI, aiohttp, REST & WebSocket APIs, OpenAI-compatible APIs, API-key auth, Streamlit, Gradio |
 | **Generative AI & LLMs** | LLMs, RAG, AI agents, prompt engineering, FAISS, LangChain, LlamaIndex, Sentence Transformers |
 | **Machine Learning** | Scikit-learn, supervised & unsupervised learning, data cleaning, feature engineering, model training & evaluation, LightGBM, Random Forest |
-| **Deep Learning** | PyTorch, TensorFlow, Keras, DNN, CNN, RNN, LSTM, autoencoders, transfer learning, ensembles |
+| **Deep Learning** | PyTorch, TensorFlow, Keras, DNN, CNN, RNN, LSTM, autoencoders, transfer learning, ensemble learning |
 | **Computer Vision** | YOLOv8, OpenCV, image classification, object detection, OCR, ResNet feature extraction |
 | **Data** | Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel |
 | **Tools & infra** | Linux, Bash, Docker, Nginx, Git, GitHub, Jupyter, Google Colab |
@@ -152,21 +152,8 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 - **Machine Learning Training (120 h)** — National Telecommunication Institute (NTI) · `06/2025 – 08/2025` · Grade A (Excellent)
 - **Introducing Generative AI with AWS** — Udacity · `05/2025 – 06/2025` · Certificate of Completion
 
----
-
-### 🐍 Contribution Activity
-
-<div align="center">
-
-<!-- Generated daily by .github/workflows/snake.yml (appears after the first workflow run) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoudhussein77/mahmoudhussein77/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoudhussein77/mahmoudhussein77/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/mahmoudhussein77/mahmoudhussein77/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
-</picture>
-
-</div>
-
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:f72585,50:7209b7,100:3a0ca3&section=footer" width="100%" alt=""/>
+<br/>
+<img src="https://komarev.com/ghpvc/?username=mahmoudhussein77&label=Profile%20Views&color=7209b7&style=flat" alt="Profile views"/>
 </div>
