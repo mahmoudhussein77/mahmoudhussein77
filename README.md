@@ -95,7 +95,7 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 - Optimized NVIDIA NeMo **Magpie TTS** inference with CUDA Graphs and a batched multi-stream engine: **6.44× faster** (RTF 0.65 → 0.10). On the production server it measured **70 ms average time-to-first-audio** at 10 concurrent calls, with 0 failures up to 22 calls on one GPU.
 - Turned an offline Chatterbox-based Saudi Arabic TTS checkpoint into a streaming telephony service (FastAPI + Asterisk AudioSocket): RTF **1.91 → 0.66**, delay before speech **3.86 s → 0.85 s**, call dropouts **470 → 0**.
 - Built a multilingual **ASR** streaming service on vLLM (FP8) with VAD segmentation and partial transcripts: **96 concurrent real-time streams, 0 failures** in load testing.
-- Built a bilingual Arabic/Latin **name-gender classifier** on a 2.86 M-name dictionary drawn from 7 sources, with Arabic→Latin phonetic matching. Coverage went from **92.1% → 95.1%** on a 20,000-record company dataset.
+- Built a bilingual Arabic/Latin **name-gender classifier** on a 2.86 M-name dictionary drawn from 7 sources, and an offline ML fallback. Adding Arabic→Latin phonetic matching raised coverage from **92% → 96%** (dictionary + fallback model combined) on a 20,000-record company dataset.
 - Designed shared OpenAI-compatible HTTP and WebSocket APIs, Arabic / English / Urdu text normalization and pronunciation rules, and offline deployment bundles with checksums and rollback.
 
 ---
@@ -122,8 +122,8 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 
 | ⚡ Inference speed-up | ⏱️ Time to first audio | 📡 Concurrent ASR streams | 📈 Classifier coverage |
 |:---:|:---:|:---:|:---:|
-| **6.44×** | **70 ms** @ 10 calls | **96**, 0 failures | **92.1% → 95.1%** |
-| Magpie TTS, CUDA Graphs | Magpie TTS, production server | Jais-ASR load test | 20,000-record dataset |
+| **6.44×** | **70 ms** @ 10 calls | **96**, 0 failures | **92% → 96%** |
+| Magpie TTS, CUDA Graphs | Magpie TTS, production server | Jais-ASR load test | 20,000-record dataset, dictionary + fallback model |
 
 </div>
 
