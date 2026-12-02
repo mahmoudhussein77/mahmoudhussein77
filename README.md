@@ -9,7 +9,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:3a0ca3,50:7209b7,100:f72585&text=Mahmoud%20Hussein&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%7C%20Speech%20AI%20%C2%B7%20Arabic%20NLP%20%C2%B7%20Model%20Serving&descAlignY=58&descSize=18" width="100%" alt="Mahmoud Hussein - AI Engineer"/>
 
 <a href="https://www.linkedin.com/in/mahmoud-hussein-9355063a5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:mh2586@fayoum.edu.eg"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:mahmoudsadik80@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/mahmoudhussein77?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
 <br/><br/>
