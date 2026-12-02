@@ -1,12 +1,12 @@
 <!--
   GitHub profile README for github.com/mahmoudhussein77 (repository: mahmoudhussein77/mahmoudhussein77).
-  Draft 2026-12-02. Before publishing, fill in or delete every line marked TODO.
+  Draft 2026-12-02.
   Numbers come from the measured results in D:\portfolio (01-07). Don't add figures that aren't there.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:3a0ca3,50:7209b7,100:f72585&text=Mahmoud%20Hussein%20Sadiq&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%7C%20Speech%20AI%20%C2%B7%20Arabic%20NLP%20%C2%B7%20Model%20Serving&descAlignY=58&descSize=18" width="100%" alt="Mahmoud Hussein Sadiq - AI Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:3a0ca3,50:7209b7,100:f72585&text=Mahmoud%20Hussein&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%7C%20Speech%20AI%20%C2%B7%20Arabic%20NLP%20%C2%B7%20Model%20Serving&descAlignY=58&descSize=18" width="100%" alt="Mahmoud Hussein - AI Engineer"/>
 
 <a href="https://www.linkedin.com/in/mahmoud-hussein-9355063a5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mh2586@fayoum.edu.eg"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -86,7 +86,7 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 
 ### 💼 Experience
 
-**AI Engineer** — TODO: company name (only if you're allowed to publish it) · TODO: city · `TODO: MM/YYYY – Present`
+**AI Engineer** — Logic-Leap · Cairo, Egypt · `08/2026 – Present`
 
 I build and deploy real-time Speech AI services from open-source checkpoints, from inference optimization to production APIs on Linux GPU servers:
 
@@ -156,10 +156,15 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmoudhussein77&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudhussein77&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahmoudhussein77&theme=tokyonight" alt="GitHub stats"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mahmoudhussein77&theme=tokyonight" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=mahmoudhussein77&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<!-- Generated daily by .github/workflows/snake.yml (appears after the first workflow run) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoudhussein77/mahmoudhussein77/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoudhussein77/mahmoudhussein77/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/mahmoudhussein77/mahmoudhussein77/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+</picture>
 
 </div>
 
