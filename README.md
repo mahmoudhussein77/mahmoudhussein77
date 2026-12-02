@@ -34,7 +34,10 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cpp,c,java,pytorch,tensorflow,sklearn,opencv,fastapi,linux,docker,nginx,bash,git,github,vscode&theme=dark&perline=8" alt="Tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=py,cpp,c,html,pytorch,tensorflow,sklearn,opencv&theme=dark" alt="Tech stack icons"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,linux,docker,nginx,bash,git,github&theme=dark" alt="Tech stack icons"/>
+<img src="assets/jupyter.svg" width="48" height="48" alt="Jupyter"/>
 
 <br/><br/>
 
@@ -57,10 +60,7 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab"/>
-
-<br/><br/>
 
 </div>
 
@@ -80,7 +80,7 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 | **Computer Vision** | YOLOv8, OpenCV, image classification, object detection, OCR, ResNet feature extraction |
 | **Data** | Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel |
 | **Tools & infra** | Linux, Bash, Docker, Nginx, Git, GitHub, Jupyter, Google Colab |
-| **Languages** | Python (proficient), C++, C, Java |
+| **Languages** | Python (proficient), C++, C, HTML |
 
 </details>
 
@@ -95,7 +95,7 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 - Optimized NVIDIA NeMo **Magpie TTS** inference with CUDA Graphs and a batched multi-stream engine: **6.44× faster** (RTF 0.65 → 0.10). On the production server it measured **70 ms average time-to-first-audio** at 10 concurrent calls, with 0 failures up to 22 calls on one GPU.
 - Turned an offline Chatterbox-based Saudi Arabic TTS checkpoint into a streaming telephony service (FastAPI + Asterisk AudioSocket): RTF **1.91 → 0.66**, delay before speech **3.86 s → 0.85 s**, call dropouts **470 → 0**.
 - Built a multilingual **ASR** streaming service on vLLM (FP8) with VAD segmentation and partial transcripts: **96 concurrent real-time streams, 0 failures** in load testing.
-- Built a bilingual Arabic/Latin **name-gender classifier** on a 2.86 M-name dictionary drawn from 7 sources, with Arabic→Latin phonetic matching. Coverage went from **92.1% → 95.1%** on a 10,000-record company dataset.
+- Built a bilingual Arabic/Latin **name-gender classifier** on a 2.86 M-name dictionary drawn from 7 sources, with Arabic→Latin phonetic matching. Coverage went from **92.1% → 95.1%** on a 20,000-record company dataset.
 - Designed shared OpenAI-compatible HTTP and WebSocket APIs, Arabic / English / Urdu text normalization and pronunciation rules, and offline deployment bundles with checksums and rollback.
 
 ---
@@ -123,7 +123,7 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 | ⚡ Inference speed-up | ⏱️ Time to first audio | 📡 Concurrent ASR streams | 📈 Classifier coverage |
 |:---:|:---:|:---:|:---:|
 | **6.44×** | **70 ms** @ 10 calls | **96**, 0 failures | **92.1% → 95.1%** |
-| Magpie TTS, CUDA Graphs | Magpie TTS, production server | Jais-ASR load test | 10,000-record dataset |
+| Magpie TTS, CUDA Graphs | Magpie TTS, production server | Jais-ASR load test | 20,000-record dataset |
 
 </div>
 
