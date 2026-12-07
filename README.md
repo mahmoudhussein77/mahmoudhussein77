@@ -8,7 +8,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:3a0ca3,50:7209b7,100:f72585&text=Mahmoud%20Hussein&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%7C%20Speech%20AI%20%C2%B7%20Arabic%20NLP%20%C2%B7%20Model%20Serving&descAlignY=58&descSize=18" width="100%" alt="Mahmoud Hussein - AI Engineer"/>
 
-<a href="https://www.linkedin.com/in/mahmoud-hussein-9355063a5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/mahmoud-hussein-heiba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mahmoudsadik80@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/mahmoudhussein77?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
@@ -64,8 +64,6 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 
 </div>
 
-<br/><br/>
-
 <details>
 <summary><b>Full skills list by specialization</b></summary>
 <br/>
@@ -94,9 +92,9 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 
 I build and deploy real-time Speech AI services from open-source checkpoints, from inference optimization to production APIs on Linux GPU servers:
 
-- Optimized NVIDIA NeMo **Magpie TTS** inference with CUDA Graphs and a batched multi-stream engine: **6.44× faster** (RTF 0.65 → 0.10). On the production server it measured **70 ms average time-to-first-audio** at 10 concurrent calls, with 0 failures up to 22 calls on one GPU.
-- Turned an offline Chatterbox-based Saudi Arabic TTS checkpoint into a streaming telephony service (FastAPI + Asterisk AudioSocket): RTF **1.91 → 0.66**, delay before speech **3.86 s → 0.85 s**, call dropouts **470 → 0**.
-- Built a multilingual **ASR** streaming service on vLLM (FP8) with VAD segmentation and partial transcripts: **96 concurrent real-time streams, 0 failures** in load testing.
+- Optimized a **Saudi Arabic TTS** model's inference with CUDA Graphs and a batched multi-stream engine: **6.44× faster** (RTF 0.65 → 0.10). On the production server it measured **70 ms average time-to-first-audio** at 10 concurrent calls, with 0 failures up to 22 calls on one GPU.
+- Turned an offline **Arabic TTS** checkpoint into a streaming telephony service (FastAPI + Asterisk AudioSocket): RTF **1.91 → 0.66**, delay before speech **3.86 s → 0.85 s**, call dropouts **470 → 0**.
+- Built a **multilingual speech recognition** streaming service on vLLM (FP8) with VAD segmentation and partial transcripts: **96 concurrent real-time streams, 0 failures** in load testing.
 - Built a bilingual Arabic/Latin **name-gender classifier** on a 2.86 M-name dictionary drawn from 7 sources, and an offline ML fallback. Adding Arabic→Latin phonetic matching raised coverage from **92% → 96%** (dictionary + fallback model combined) on a 20,000-record company dataset.
 - Designed shared OpenAI-compatible HTTP and WebSocket APIs, Arabic / English / Urdu text normalization and pronunciation rules, and offline deployment bundles with checksums and rollback.
 
@@ -108,11 +106,11 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 
 | Project | What it is | Highlights | Stack |
 |---|---|---|---|
-| 🎙️ **Magpie TTS** | Saudi Arabic TTS service on NVIDIA NeMo Magpie | 6.44× speed-up · 70 ms TTFA @ 10 calls · batched CUDA-Graph engine · Arabic number & pronunciation normalization | PyTorch · NeMo · CUDA Graphs · aiohttp · WebSockets |
-| 📞 **NAMAA TTS** | Real-time Saudi Arabic TTS for telephony (Chatterbox-based) | RTF 1.91 → 0.66 · first speech 3.86 s → 0.85 s · dropouts 470 → 0 · static KV cache + `torch.compile` | PyTorch · FastAPI · Asterisk AudioSocket · Nginx |
-| 🗣️ **Jais-ASR** | Multilingual speech recognition service | 96 concurrent streams, 0 failures · VAD segmentation · partial transcripts · capacity-aware scheduling | vLLM · FP8 · FastAPI · WebSockets |
-| 🇬🇧 **Kokoro TTS** | Lightweight English TTS service | 57 ms first audio on the server · no measurable impact on the Arabic TTS service | PyTorch · aiohttp · WebSockets |
-| 🇵🇰 **Matcha Urdu TTS** | Urdu TTS without PyTorch | ONNX Runtime + NumPy ISTFT · ~0.4 GB environment · ~160 ms TTFA @ 4 calls · Urdu number normalization | ONNX Runtime · NumPy · aiohttp |
+| 🎙️ **Saudi TTS** | Saudi Arabic text-to-speech service | 6.44× speed-up · 70 ms TTFA @ 10 calls · batched CUDA-Graph engine · Arabic number & pronunciation normalization | PyTorch · NeMo · CUDA Graphs · aiohttp · WebSockets |
+| 📞 **Arabic TTS** | Real-time Arabic text-to-speech for telephony | RTF 1.91 → 0.66 · first speech 3.86 s → 0.85 s · dropouts 470 → 0 · static KV cache + `torch.compile` | PyTorch · FastAPI · Asterisk AudioSocket · Nginx |
+| 🗣️ **Multilingual ASR** | Multilingual speech recognition service | 96 concurrent streams, 0 failures · VAD segmentation · partial transcripts · capacity-aware scheduling | vLLM · FP8 · FastAPI · WebSockets |
+| 🇬🇧 **English TTS** | Lightweight English TTS service | 57 ms first audio on the server · no measurable impact on the Saudi TTS service | PyTorch · aiohttp · WebSockets |
+| 🇵🇰 **Urdu TTS** | Urdu TTS without PyTorch | ONNX Runtime + NumPy ISTFT · ~0.4 GB environment · ~160 ms TTFA @ 4 calls · Urdu number normalization | ONNX Runtime · NumPy · aiohttp |
 | 🎛️ **TTS Studio** | Web app for the three TTS services | Full & streaming generation · voice / speed / format controls · latency metrics | Streamlit · HTTP · WebSockets |
 | 🧑‍🤝‍🧑 **Gender Classifier** | Bilingual Arabic/Latin name → gender | 2.86 M names from 7 sources · phonetic matching · offline ML fallback · CSV/Excel batch | Pandas · PyArrow · Transformers · Streamlit |
 
@@ -125,7 +123,7 @@ I build and deploy real-time Speech AI services from open-source checkpoints, fr
 | ⚡ Inference speed-up | ⏱️ Time to first audio | 📡 Concurrent ASR streams | 📈 Classifier coverage |
 |:---:|:---:|:---:|:---:|
 | **6.44×** | **70 ms** @ 10 calls | **96**, 0 failures | **92% → 96%** |
-| Magpie TTS, CUDA Graphs | Magpie TTS, production server | Jais-ASR load test | 20,000-record dataset, dictionary + fallback model |
+| Saudi TTS, CUDA Graphs | Saudi TTS, production server | Multilingual ASR load test | 20,000-record dataset, dictionary + fallback model |
 
 </div>
 
