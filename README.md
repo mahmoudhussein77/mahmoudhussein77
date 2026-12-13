@@ -88,7 +88,7 @@ My foundation is classical Machine Learning, Deep Learning, Computer Vision, RAG
 
 ### 💼 Experience
 
-**AI Engineer** — Logic-Leap · Cairo, Egypt · `08/2026 – Present`
+**AI Engineer** — Maharah · Cairo, Egypt · `08/2026 – Present`
 
 I build and deploy real-time Speech AI services from open-source checkpoints, from inference optimization to production APIs on Linux GPU servers:
 
